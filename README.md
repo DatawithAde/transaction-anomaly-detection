@@ -8,7 +8,7 @@ At what alert threshold does the cost of investigating false positives exceed th
 
 ## Why I built this
 
-At Shell, I worked with real-time readings from IoT energy and tank-monitoring devices, separating sensor and data-capture faults from genuine operating anomalies so that operations teams only investigated alerts worth their time. This project is the same problem in a different domain: too many alerts, most of them noise, and someone has to decide which ones to chase. The dataset changed; the method didn't.
+At Burdva Limited, I investigated real-time monitoring exceptions across 14 sites, filtering system faults from genuine anomalies to cut false-positive triage time by 40% while maintaining a 95% SLA compliance rate. This project is the same problem in a different domain: too many alerts, most of them noise, and someone has to decide which ones to chase. The dataset changed; the method didn't.
 
 ## The headline result
 
