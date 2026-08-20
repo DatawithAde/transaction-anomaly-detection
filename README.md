@@ -74,4 +74,4 @@ Python (pandas, scikit-learn), SQL via DuckDB, Tableau Public.
 
 ## Author
 
-Samuel Ayorinde — [LinkedIn](https://linkedin.com/in/samuel-ayorinde-5a3554332) · [GitHub](https://github.com/DatawithAde)
+Samuel Ayorinde — [LinkedIn](https://www.linkedin.com/in/adeyemi-ayorinde-58914b234) · [GitHub](https://github.com/DatawithAde)
